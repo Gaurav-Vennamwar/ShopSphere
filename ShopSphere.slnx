@@ -1,2 +1,7 @@
 <Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Services/">
+    <Project Path="src/Services/ShopSphere.Catalog.Api/ShopSphere.Catalog.Api.csproj" />
+    <Project Path="src/Services/ShopSphere.Orders.Api/ShopSphere.Orders.Api.csproj" />
+  </Folder>
 </Solution>
